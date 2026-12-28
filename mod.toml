@@ -1,0 +1,6 @@
+id = "ressources-10xstacksize"
+name = "Ressources - 10x Stack Size"
+version = "1.0.0"
+author = "Ralfito"
+description = "Multiplies all stackable resource and material stack sizes by 10x (equipment and single items remain unchanged)."
+assets = ["Data/Resources/StackSizes.xml"]

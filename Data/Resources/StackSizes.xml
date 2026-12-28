@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <StackSize Id="StackSize.Small" Modify="Patch" Quantity="100" />
+    <StackSize Id="StackSize.Processed" Modify="Patch" Quantity="200" />
+    <StackSize Id="StackSize.HandRefined" Modify="Patch" Quantity="250" />
+    <StackSize Id="StackSize.Raw" Modify="Patch" Quantity="500" />
+</Defs>
